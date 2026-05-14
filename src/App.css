@@ -1,0 +1,85 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cyber-header {
+  position: relative;
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 2px solid var(--neon-green);
+  margin-bottom: 2rem;
+}
+
+.scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--neon-blue);
+  opacity: 0.3;
+  animation: scan 3s linear infinite;
+}
+
+@keyframes scan {
+  from { top: 0; }
+  to { top: 100%; }
+}
+
+.cyber-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cyber-nav button.active {
+  background: var(--neon-green);
+  color: var(--dark-bg);
+  box-shadow: 0 0 15px var(--neon-green);
+}
+
+.cyber-main {
+  flex-grow: 1;
+}
+
+.cyber-panel {
+  animation: flicker 0.15s infinite alternate;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.98; }
+  100% { opacity: 1; }
+}
+
+.placeholder-viz {
+  height: 300px;
+  border: 1px dashed var(--text-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: var(--text-dim);
+}
+
+.dimmed {
+  color: var(--text-dim);
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--neon-green);
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
